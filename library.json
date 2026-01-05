@@ -1,0 +1,23 @@
+{
+    "name": "InfiniteFunctionButton",
+    "version": "1.0.0",
+    "description": "Allows assigning multiple functions to a single push button, depending on how long it is pressed. Can provide user feedback indicating when to release the button to trigger a specific function.",
+    "keywords": "simple, button, andeos",
+    "repository":
+    {
+        "type": "git",
+        "url": "https://github.com/MrAndeos/InfiniteFunctionButton.git"
+    },
+    "authors":
+    [
+        {
+            "name": "Andeos",
+            "email": "andeos@highspeedelectronics.com",
+            "url": "https://github.com/MrAndeos",
+            "maintainer": true
+        }
+    ],
+    "frameworks": "arduino",
+    "platforms": "*",
+    "license": "MIT"
+}

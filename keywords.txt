@@ -1,0 +1,19 @@
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+InfiniteFunctionButton	KEYWORD1
+IntermediateFunction	KEYWORD1
+Callback	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+begin	KEYWORD2
+addIntermediateFunction	KEYWORD2
+setEndingFunction	KEYWORD2
+handleInterruptAndFunctions	KEYWORD2
+onInterrupt	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
